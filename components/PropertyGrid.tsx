@@ -23,7 +23,7 @@ export default function PropertyGrid({ properties }: PropertyGridProps) {
 
   return (
     <section id="apartments" className="py-20 bg-cream">
-      <div className="container mx-auto px-1 md:px-2">
+      <div className="container mx-auto px-4 md:px-12">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-3xl md:text-5xl font-bold text-navy">
             Discover Our Featured Apartments

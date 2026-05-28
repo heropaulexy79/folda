@@ -22,7 +22,7 @@ export default function Navbar() {
           : "bg-transparent py-8"
       }`}
     >
-      <div className="container mx-auto px-1 md:px-2 flex justify-between items-center">
+      <div className="container mx-auto px-4 md:px-12 flex justify-between items-center">
         <Link href="/" className="flex items-center space-x-3 group">
           <div className="w-12 h-12 bg-navy rounded-2xl flex items-center justify-center transition-transform group-hover:scale-110 duration-500">
             <span className="text-gold font-bold text-2xl">S</span>

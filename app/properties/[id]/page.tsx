@@ -24,7 +24,7 @@ export default function PropertyPage({ params }: { params: Promise<{ id: string 
     <main className="min-h-screen relative pt-20">
       <Navbar />
       
-      <div className="container mx-auto px-1 md:px-2 py-12">
+      <div className="container mx-auto px-4 md:px-12 py-12">
         <Link href="/#apartments" className="flex items-center text-navy font-bold mb-8 hover:text-gold transition-colors">
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5 mr-2">
             <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
