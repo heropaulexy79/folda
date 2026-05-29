@@ -39,7 +39,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative h-screen w-full overflow-hidden bg-navy">
+    <section className="relative h-[70vh] md:h-screen w-full overflow-hidden bg-navy">
       {slides.map((slide, index) => (
         <div
           key={index}
@@ -56,11 +56,11 @@ export default function Hero() {
               index === currentSlide ? "scale-110" : "scale-100"
             }`}
           />
-          <div className="absolute inset-0 flex items-start md:items-center justify-center text-center p-4 pt-48 md:pt-32">
+          <div className="absolute inset-0 flex items-start md:items-center justify-center text-center p-4 pt-32 md:pt-32 md:pb-20">
             <div className={`max-w-4xl space-y-8 transition-all duration-1000 delay-300 ${
               index === currentSlide ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
             }`}>
-              <h1 className="text-5xl md:text-8xl font-bold text-white leading-[1.1] tracking-tight">
+              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white leading-[1.1] tracking-tight">
                 {slide.title}
               </h1>
               <p className="text-xl md:text-3xl text-cream/80 font-light max-w-2xl mx-auto">
@@ -80,7 +80,7 @@ export default function Hero() {
       ))}
 
       {/* Slide Indicators */}
-      <div className="absolute bottom-12 left-1/2 -translate-x-1/2 flex space-x-4">
+      <div className="absolute bottom-8 md:bottom-12 left-1/2 -translate-x-1/2 flex space-x-4">
         {slides.map((_, index) => (
           <button
             key={index}
