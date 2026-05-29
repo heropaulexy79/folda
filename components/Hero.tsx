@@ -56,7 +56,7 @@ export default function Hero() {
               index === currentSlide ? "scale-110" : "scale-100"
             }`}
           />
-          <div className="absolute inset-0 flex items-start md:items-center justify-center text-center p-4 pt-32 md:pt-32 md:pb-20">
+          <div className="absolute inset-0 flex items-center justify-center text-center p-4 pt-20 md:pt-32 md:pb-20">
             <div className={`max-w-4xl space-y-8 transition-all duration-1000 delay-300 ${
               index === currentSlide ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
             }`}>
@@ -80,7 +80,7 @@ export default function Hero() {
       ))}
 
       {/* Slide Indicators */}
-      <div className="absolute bottom-8 md:bottom-12 left-1/2 -translate-x-1/2 flex space-x-4">
+      <div className="absolute bottom-8 md:bottom-12 left-1/2 -translate-x-1/2 md:left-auto md:right-12 md:translate-x-0 flex space-x-4">
         {slides.map((_, index) => (
           <button
             key={index}
